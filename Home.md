@@ -48,12 +48,12 @@ Welcome to the MedicareDataAnalysisProject wiki!
 
 1. Pie Plots displaying the summarized information on hospital ranking parameters
 
-       ![](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Pie-Charts-Percentage.png)
+      [Pie Charts Percentage Image](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Pie-Charts-Percentage.png) 
 
-xii. Stacked bar plots displaying the number of hospitals categorized as above, below and same as national average.
+2. Stacked bar plots displaying the number of hospitals categorized as above, below and same as national average.
        
-       ![](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Measures-National-Compare.png)
+       [Measures National Compare Image](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Measures-National-Compare.png)
        
-xiii. Bar plot displaying under the number of hospitals ranked overall.
+3. Bar plot displaying under the number of hospitals ranked overall.
 
-       ![](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
+       [Hospital Overall Ranking Image](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
