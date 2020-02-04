@@ -56,4 +56,4 @@ Welcome to the MedicareDataAnalysisProject wiki!
        
 3. Bar plot displaying under the number of hospitals ranked overall.
    
-       [https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png](Hospital Overall Ranking)
+      [Hospital Overall Ranking](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
