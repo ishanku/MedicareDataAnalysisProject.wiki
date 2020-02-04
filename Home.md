@@ -55,5 +55,5 @@ Welcome to the MedicareDataAnalysisProject wiki!
       [Measures National Compare](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Measures-National-Compare.png)
        
 3. Bar plot displaying under the number of hospitals ranked overall.
-
-       [Hospital Overall Rating](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
+   
+       [https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png](Hospital Overall Ranking)
