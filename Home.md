@@ -52,7 +52,8 @@ Welcome to the MedicareDataAnalysisProject wiki!
 
 2. Stacked bar plots displaying the number of hospitals categorized as above, below and same as national average.
        
+      [Measures National Compare](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Measures-National-Compare.png)
        
 3. Bar plot displaying under the number of hospitals ranked overall.
 
-       ![Hospital Overall Rating](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
+       [Hospital Overall Rating](https://github.com/ishanku/MedicareDataAnalysisProject/blob/Roopa-branch/output/Hospital-Overall-Ranking.png)
