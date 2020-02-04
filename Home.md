@@ -1,6 +1,5 @@
-Welcome to the MedicareDataAnalysisProject wiki!
 
-# Analysis on Hospital ranking parameters
+# 1. Analysis on Hospital ranking parameters
 ## Retrieving the dataset from the source data.medicare.com
 
 1. Downloaded the latest(2019) Hospital General Information.csv from data.medicare.gov
